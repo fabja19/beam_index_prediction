@@ -1,0 +1,20 @@
+data:
+  class_path: lib.data.pl_datamodule.LitRMBeamIndicesTXRX
+  init_args:
+    dataset_path :  ./dataset
+    beam_dir : ./dataset/all_data_iso_v3/indices_241115-123542
+    input_list : 
+      - tx_one_hot
+      - ndsms
+      - azimuth
+      - dist2d
+    thresh: 0.2
+    z_step: 1
+    z_max: 32
+trainer:
+  max_epochs: 50
+model:
+  init_args:
+    loss_fn: LossRegGain
+    loss_fn_params:
+      nant : 128 # not nice, whatever

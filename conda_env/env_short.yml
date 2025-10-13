@@ -1,0 +1,32 @@
+name: cuda124
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pytorch=2.4
+  - torchvision=0.19.0
+  - pytorch-lightning=2.3.3
+  - pytorch-cuda=12.4
+  - mkl=2022.1
+  - torchmetrics=1.4
+  - matplotlib
+  - scikit-image
+  - torchinfo
+  - tensorboard
+  - ipykernel
+  - pandas
+  - ca-certificates
+  - certifi
+  - openssl
+  - h5py
+  - pip:
+      - docstring-parser
+      - importlib-resources
+      - jsonargparse
+      - nvidia-htop
+      - termcolor
+      - typeshed-client
+prefix: /home/fabianjaensch/.conda/envs/env_mamba/envs/cuda124

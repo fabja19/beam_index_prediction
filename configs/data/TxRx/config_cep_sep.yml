@@ -1,0 +1,37 @@
+# ERROR in index combining
+data:
+  class_path: lib.data.pl_datamodule.LitRMBeamIndicesTXRX
+  init_args:
+    dataset_path :  ./dataset
+    beam_dir : ./dataset/all_data_iso_v3/indices_241115-123542
+    input_list : 
+      - tx_one_hot
+      - ndsms
+      - azimuth
+      - dist2d
+    thresh: 0.2
+    z_step: 1
+    z_max: 32
+trainer:
+  max_epochs: 50
+  # limit_train_batches: 50
+  # limit_val_batches: 10
+model:
+  class_path: lib.models.pl_lightningmodule.LitUNetDCN
+  init_args:
+    loss_fn: LossPairAdd
+    loss_fn_params:
+      loss_fn1: 'LossCEWeighted' 
+      loss_fn1_params: {}
+      loss_fn2: 'LossPairAdd'
+      loss_fn2_params: 
+        loss_fn1: 'LossCEWeighted' 
+        loss_fn1_params: {}
+        loss_fn2: 'LossCEWeighted' 
+        loss_fn2_params: {}
+        nant1: 8
+        nant2: 4
+        target_dim2: 5
+      nant1 : 4 # not nice, whatever
+      nant2 : 32 # not nice, whatever
+      target_dim2: 6
