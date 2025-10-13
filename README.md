@@ -22,7 +22,7 @@ To install the required packages via conda run:
 conda env create -f conda_env/env_long.yml
 ```
 
-The environment has been used on Linux computers with CUDA 11.8 and A100 GPUs. On different OS/hardware, you may need to use the less restrictive file [conda_env/env_short.yml](conda_env/env_short.yml) and/or adjust some package versions.
+The environment has been used on Linux computers with CUDA 12.6 and A100 GPUs. On different OS/hardware, you may need to use the less restrictive file [conda_env/env_short.yml](conda_env/env_short.yml) and/or adjust some package versions.
 
 ## Basic Usage
 
