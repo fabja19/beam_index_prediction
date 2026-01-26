@@ -5,8 +5,20 @@ This is the official implementation of our experiments on learning beam index ma
 
 If you find this useful and use our code, please cite our paper:
 
-> TBD
 
+> [F. Jaensch, G. Caire and B. Demir, "Beam Index Map Prediction in Unseen Environments From Geospatial Data," in IEEE Wireless Communications Letters](https://ieeexplore.ieee.org/document/11363011)
+```bibtex
+@ARTICLE{11363011,
+  author={Jaensch, Fabian and Caire, Giuseppe and Demir, Begüm},
+  journal={IEEE Wireless Communications Letters}, 
+  title={Beam Index Map Prediction in Unseen Environments From Geospatial Data}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Tensors;Indexes;Training;Urban areas;Azimuth;Base stations;Vectors;Buildings;Vegetation mapping;Spatial resolution;Convolutional Neural Networks;Machine Learning;MIMO},
+  doi={10.1109/LWC.2026.3657504}}
+```
 
 <img src="figs/sample_city_map.png" width="150" /> <img src="figs/sample_img.png" width="150" /> <img src="figs/sample_gt.png" width="150" /> <img src="figs/colorbar.png" width="31" />
 
